@@ -1,0 +1,4 @@
+# chat exports are other people's words, keep them out
+*.json
+!example/made-up-server.json
+__pycache__/
